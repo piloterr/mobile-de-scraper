@@ -331,11 +331,11 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].first_registration` | string |  |
 | `results[].price_rating_label` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Code examples in other languages
 
