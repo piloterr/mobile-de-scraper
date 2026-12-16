@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Mobile Ad API](#mobile-ad-api) | `/v2/mobile/ad` | 3 | Mobile Ad API. Fetch full car listing data from a mobile.de ad URL or numeric id. Returns pricing, specs, images and features via webunlocker. |
-| [Mobile Search API](#mobile-search-api) | `/v2/mobile/search` | 3 | Mobile Search API. Same mobile.de inventory for every locale. `locale` sets the language label and ad links, not which cars are returned. (3 credits) |
+| [Mobile Ad API](#mobile-ad-api) | `/v2/mobile/ad` | 300 | Mobile Ad API. Fetch full car listing data from a mobile.de ad URL or numeric id. Returns pricing, specs, images and features via webunlocker. |
+| [Mobile Search API](#mobile-search-api) | `/v2/mobile/search` | 300 | Mobile Search API. Same mobile.de inventory for every locale. `locale` sets the language label and ad links, not which cars are returned. (300 credits) |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Mobile Ad API. Fetch full car listing data from a mobile.de ad URL or numeric id. Returns pricing, specs, images and features via webunlocker.
 
-`GET | POST https://api.piloterr.com/v2/mobile/ad` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mobile/ad` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -179,9 +179,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Mobile Search API
 
-Mobile Search API. Same mobile.de inventory for every locale. `locale` sets the language label and ad links, not which cars are returned. (3 credits)
+Mobile Search API. Same mobile.de inventory for every locale. `locale` sets the language label and ad links, not which cars are returned. (300 credits)
 
-`GET | POST https://api.piloterr.com/v2/mobile/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mobile/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -379,7 +379,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/mobile/ad` **3**, `/v2/mobile/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/mobile/ad` **300**, `/v2/mobile/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the mobile.de API return?
 
