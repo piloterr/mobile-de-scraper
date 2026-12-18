@@ -8,15 +8,15 @@
 
 The **Piloterr mobile.de Scraper API** lets you extract public data from mobile.de as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Mobile Ad API** — Mobile Ad API.
-- **Mobile Search API** — Mobile Search API.
+- **Mobile Ad API** — mobile.de ad API: get a full car listing by ad URL or numeric ID, with price, specifications, images, features and ratings.
+- **Mobile Search API** — Search mobile.de car listings by search URL or make and model code, with prices and pagination.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Mobile Ad API](#mobile-ad-api) | `/v2/mobile/ad` | 300 | Mobile Ad API. Fetch full car listing data from a mobile.de ad URL or numeric id. Returns pricing, specs, images and features via webunlocker. |
-| [Mobile Search API](#mobile-search-api) | `/v2/mobile/search` | 300 | Mobile Search API. Same mobile.de inventory for every locale. `locale` sets the language label and ad links, not which cars are returned. (300 credits) |
+| [Mobile Ad API](#mobile-ad-api) | `/v2/mobile/ad` | 300 | mobile.de ad API |
+| [Mobile Search API](#mobile-search-api) | `/v2/mobile/search` | 300 | Search mobile.de car listings by search URL or make and model code, with prices and pagination. The 10 locales change labels and links, not the cars. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Mobile Ad API
 
-Mobile Ad API. Fetch full car listing data from a mobile.de ad URL or numeric id. Returns pricing, specs, images and features via webunlocker.
+mobile.de ad API: get a full car listing by ad URL or numeric ID, with price, specifications, images, features and ratings.
 
 `GET | POST https://api.piloterr.com/v2/mobile/ad` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -179,7 +179,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Mobile Search API
 
-Mobile Search API. Same mobile.de inventory for every locale. `locale` sets the language label and ad links, not which cars are returned. (300 credits)
+Search mobile.de car listings by search URL or make and model code, with prices and pagination. The 10 locales change labels and links, not the cars.
 
 `GET | POST https://api.piloterr.com/v2/mobile/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -419,12 +419,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
-- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
